@@ -7,7 +7,7 @@
  *   node examples/node/fetch-markets.mjs
  */
 
-const API_BASE = "https://infoflow.finance/api/exchange/v1/px";
+const API_BASE = "https://infoflow.xyz/api/exchange/v1/px";
 const HEADERS = { "User-Agent": "InfoFlow-API-Example/1.0" };
 
 function fmtPct(priceE6) {
@@ -34,7 +34,7 @@ async function main() {
     const lead = top?.groupItemTitle || top?.outcomeALabel || "Yes";
     console.log(`• ${ev.title}`);
     console.log(`  Lead: ${lead} (${fmtPct(top?.outcomeAPriceE6)}) | 24h Vol: ${fmtUsd(ev.volume24hUsdE6)}`);
-    console.log(`  Market ID: ${top?.marketId || "N/A"} | URL: https://infoflow.finance/en/event/${ev.slug}\n`);
+    console.log(`  Market ID: ${top?.marketId || "N/A"} | URL: https://infoflow.xyz/en/event/${ev.slug}\n`);
   }
 }
 

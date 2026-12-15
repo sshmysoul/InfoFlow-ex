@@ -3,7 +3,7 @@
 Place a LIMIT order on InfoFlow Prediction Market via REST API (standard library only).
 
 Required env:
-    INFOFLOW_API_KEY   Your API key from https://infoflow.finance/en/settings/api-keys (pxk_...)
+    INFOFLOW_API_KEY   Your API key from https://infoflow.xyz/en/settings/api-keys (pxk_...)
     MARKET_ID          Target marketId (discover via examples/python/fetch_markets.py)
 """
 
@@ -14,7 +14,7 @@ import time
 import urllib.error
 import urllib.request
 
-API_BASE = "https://infoflow.finance/api/exchange/v1/px"
+API_BASE = "https://infoflow.xyz/api/exchange/v1/px"
 API_KEY = os.environ.get("INFOFLOW_API_KEY")
 MARKET_ID = os.environ.get("MARKET_ID")
 

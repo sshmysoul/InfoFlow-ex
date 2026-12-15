@@ -9,7 +9,7 @@ Usage:
 import json
 import urllib.request
 
-API_BASE = "https://infoflow.finance/api/exchange/v1/px"
+API_BASE = "https://infoflow.xyz/api/exchange/v1/px"
 HEADERS = {"User-Agent": "InfoFlow-API-Example/1.0"}
 
 
@@ -46,7 +46,7 @@ def main() -> None:
         )
         print(
             f"  Market ID: {top.get('marketId', 'N/A')} "
-            f"| URL: https://infoflow.finance/en/event/{ev['slug']}\n"
+            f"| URL: https://infoflow.xyz/en/event/{ev['slug']}\n"
         )
 
 

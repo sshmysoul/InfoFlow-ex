@@ -3,7 +3,7 @@
  * Place a scoped LIMIT order on InfoFlow Prediction Market via REST API.
  *
  * Required env:
- *   INFOFLOW_API_KEY   Your API key from https://infoflow.finance/en/settings/api-keys (pxk_...)
+ *   INFOFLOW_API_KEY   Your API key from https://infoflow.xyz/en/settings/api-keys (pxk_...)
  *   MARKET_ID          Target marketId (find one via examples/node/fetch-markets.mjs)
  *
  * Optional env:
@@ -11,7 +11,7 @@
  *   QUANTITY_E6        Default: "10000000" (10 shares)
  */
 
-const API_BASE = "https://infoflow.finance/api/exchange/v1/px";
+const API_BASE = "https://infoflow.xyz/api/exchange/v1/px";
 const API_KEY = process.env.INFOFLOW_API_KEY;
 const MARKET_ID = process.env.MARKET_ID;
 
