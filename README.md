@@ -30,6 +30,8 @@ Official repository and developer resources for **[InfoFlow](https://infoflow.xy
 - **All Prediction Events**: [https://infoflow.xyz/en/trade/events](https://infoflow.xyz/en/trade/events)
 - **BTC 5-Minute Up/Down**: [https://infoflow.xyz/en/up-down/btc/5m](https://infoflow.xyz/en/up-down/btc/5m)
 - **GitHub Pages Overview**: [https://sshmysoul.github.io/InfoFlow-ex/](https://sshmysoul.github.io/InfoFlow-ex/)
+- **YouTube**: [https://www.youtube.com/@InfoFlow_ex](https://www.youtube.com/@InfoFlow_ex)
+- **Product Hunt**: [https://www.producthunt.com/products/infoflow](https://www.producthunt.com/products/infoflow)
 - **X (Twitter)**: [https://x.com/InfoFlow_ex](https://x.com/InfoFlow_ex)
 - **Telegram Community**: [https://t.me/InfoFlow_ex](https://t.me/InfoFlow_ex)
 - **Discord Community**: [https://discord.gg/hK6JQWXVMx](https://discord.gg/hK6JQWXVMx)
