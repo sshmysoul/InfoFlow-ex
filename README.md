@@ -30,8 +30,13 @@ Official repository and developer resources for **[InfoFlow](https://infoflow.xy
 - **All Prediction Events**: [https://infoflow.xyz/en/trade/events](https://infoflow.xyz/en/trade/events)
 - **BTC 5-Minute Up/Down**: [https://infoflow.xyz/en/up-down/btc/5m](https://infoflow.xyz/en/up-down/btc/5m)
 - **GitHub Pages Overview**: [https://sshmysoul.github.io/InfoFlow-ex/](https://sshmysoul.github.io/InfoFlow-ex/)
+- **LinkedIn**: [https://www.linkedin.com/company/infoflow-xyz/](https://www.linkedin.com/company/infoflow-xyz/)
 - **YouTube**: [https://www.youtube.com/@InfoFlow_ex](https://www.youtube.com/@InfoFlow_ex)
 - **Product Hunt**: [https://www.producthunt.com/products/infoflow](https://www.producthunt.com/products/infoflow)
+- **Medium Articles**:
+  - [InfoFlow vs Polymarket vs Kalshi (2026)](https://medium.com/@bn2shawnd/infoflow-vs-polymarket-vs-kalshi-leverage-5-minute-crypto-up-down-capital-efficiency-2026-0d01d59d29c9)
+  - [Top 5 Polymarket Alternatives in 2026](https://medium.com/@bn2shawnd/top-5-polymarket-alternatives-in-2026-including-leveraged-prediction-markets-fed11b229994)
+  - [Best Prediction Markets for 5-Minute BTC, ETH & SOL Up/Down Trading (2026)](https://medium.com/@bn2shawnd/best-prediction-markets-for-5-minute-btc-eth-sol-up-down-trading-2026-2e5f3762a555)
 - **X (Twitter)**: [https://x.com/InfoFlow_ex](https://x.com/InfoFlow_ex)
 - **Telegram Community**: [https://t.me/InfoFlow_ex](https://t.me/InfoFlow_ex)
 - **Discord Community**: [https://discord.gg/hK6JQWXVMx](https://discord.gg/hK6JQWXVMx)
